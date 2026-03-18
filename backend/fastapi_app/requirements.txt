@@ -1,0 +1,10 @@
+fastapi==0.115.8
+uvicorn[standard]==0.30.6
+psycopg[binary]==3.2.5
+python-dotenv==1.0.1
+celery==5.4.0
+redis==5.0.8
+cryptography==42.0.8
+google-auth==2.34.0
+requests==2.32.3
+python-dateutil==2.9.0.post0

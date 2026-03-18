@@ -1,0 +1,11 @@
+Django==5.1.6
+gunicorn==22.0.0
+psycopg[binary]==3.2.5
+dj-database-url==2.2.0
+whitenoise==6.7.0
+cryptography==42.0.8
+google-auth==2.34.0
+google-auth-oauthlib==1.2.1
+requests==2.32.3
+celery==5.4.0
+redis==5.0.8
